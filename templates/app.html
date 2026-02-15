@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Result Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>📚 Student Result Management System</h1>
+    
+    <div class="form-section">
+        <h2>Add New Student</h2>
+        <div class="form">
+            <input type="text" id="name" placeholder="Student Name">
+            <input type="text" id="usn" placeholder="USN">
+            <input type="number" id="marks" placeholder="Marks (0-100)">
+            <button onclick="addStudent()" class="btn-add">Add Student</button>
+        </div>
+    </div>
+
+    <div class="students-section">
+        <h2>Student Records</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>USN</th>
+                    <th>Marks</th>
+                    <th>Grade</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Modal for Student Details -->
+<div id="detailsModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2>Student Details</h2>
+        <div class="details-container">
+            <div class="detail-item">
+                <label>Name:</label>
+                <span id="detailName"></span>
+            </div>
+            <div class="detail-item">
+                <label>USN:</label>
+                <span id="detailUSN"></span>
+            </div>
+            <div class="detail-item">
+                <label>Marks:</label>
+                <span id="detailMarks"></span>
+            </div>
+            <div class="detail-item">
+                <label>Grade:</label>
+                <span id="detailGrade"></span>
+            </div>
+            <div class="detail-item">
+                <label>Status:</label>
+                <span id="detailStatus"></span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
