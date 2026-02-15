@@ -1,27 +1,28 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
     <title>Student Result Management</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-    <script src="{{ url_for('static', filename='script.js') }}"></script>
-
+    <script src="{{ url_for('static', filename='scripts.js') }}" defer></script>
 </head>
 <body>
 
 <div class="container">
-    <h1>📚 Student Result Management System</h1>
-    
-    <div class="form-section">
+    <h1>🎓 Student Result Management</h1>
+    <p class="subtitle">Smart Student Record System with Automatic Grade Calculation</p>
+
+    <div class="form-card">
         <h2>Add New Student</h2>
         <div class="form">
             <input type="text" id="name" placeholder="Student Name">
             <input type="text" id="usn" placeholder="USN">
             <input type="number" id="marks" placeholder="Marks (0-100)">
-            <button onclick="addStudent()" class="btn-add">Add Student</button>
+            <button onclick="addStudent()">Add Student</button>
         </div>
     </div>
 
-    <div class="students-section">
+    <div class="table-card">
         <h2>Student Records</h2>
         <table>
             <thead>
@@ -38,7 +39,7 @@
     </div>
 </div>
 
-<!-- Modal for Student Details -->
+<!-- Modal -->
 <div id="detailsModal" class="modal">
     <div class="modal-content">
         <span class="close" onclick="closeModal()">&times;</span>
@@ -68,6 +69,5 @@
     </div>
 </div>
 
-<script src="script.js"></script>
 </body>
 </html>
